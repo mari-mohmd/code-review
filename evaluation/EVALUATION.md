@@ -477,7 +477,8 @@ by the projects), and which tool reports them on the flagged commit:
 | Missing `import time, math` (dronekit `71de7e8a`) | `bf3332b`, 77 min | – | ✓ | ✓ | ✓ |
 | Undefined `pp` in `plotly.py` | `70fa9801`, next day | – | ✓ | ✓ | ✓ |
 | Undefined `run_powermodels` | `8a16d039`, 6 days | – | ✓ | ✓ | ✓ |
-| **Total (12 defects)** | | **7** | **6** | **4** | **4** |
+| Missing `import math` (dronekit `789c4e7d`, validation sample) | `5c692fe`, 11 days | – | ✓ | – | ✓ |
+| **Total (13 defects)** | | **7** | **7** | **4** | **5** |
 
 \* reported when the whole file is linted, but not under diff-scoped
 filtering, because the marker line was not added by the flagged commit.
@@ -486,7 +487,7 @@ Pylint suppresses `function-redefined` for underscore-prefixed names by
 default.
 
 **Reading.** IntentCheck and the linters find almost disjoint sets of
-problems: one defect of twelve is found by both. The linters are better at
+problems: one defect of thirteen is found by both. The linters are better at
 name-resolution errors (undefined names, redefinitions of non-identical
 copies); IntentCheck is better at resource lifecycle in domain APIs,
 cross-file effects of a change, and file-level conditions the diff filter

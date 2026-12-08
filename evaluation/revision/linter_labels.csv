@@ -1,0 +1,148 @@
+tool,n,repo,sha,file,line,code,message,label
+pyflakes,0,pandapower,272d24259de28b913294ea32bccdb22976fbdf42,pandapower/pypower/newtonpf.py,546,,local variable 'p_vsc_dc_t' is assigned to but never used,A
+pyflakes,1,pandapower,2b11cdbec6de3d24ff09b4deb580050f61971553,pandapower/plotting/__init__.py,5,,'from pandapower.plotting.simple_plot import *' used; unable to detect undefined names,N
+pyflakes,2,pandapower,2b11cdbec6de3d24ff09b4deb580050f61971553,pandapower/plotting/__init__.py,5,,'pandapower.plotting.simple_plot.*' imported but unused,N
+pyflakes,3,pandapower,2b11cdbec6de3d24ff09b4deb580050f61971553,pandapower/plotting/__init__.py,6,,'from pandapower.plotting.plotly import *' used; unable to detect undefined names,N
+pyflakes,4,pandapower,2b11cdbec6de3d24ff09b4deb580050f61971553,pandapower/plotting/__init__.py,6,,'pandapower.plotting.plotly.*' imported but unused,N
+pyflakes,5,pandapower,2b11cdbec6de3d24ff09b4deb580050f61971553,pandapower/plotting/plotly.py,211,,local variable 'geolocator' is assigned to but never used,A
+pyflakes,6,dronekit,3f1e0277da2455b37ff5c5df2ac6849095f6c335,example/perf_test.py,85,,Missing parentheses in call to 'print'. Did you mean print(...)?,N
+pyflakes,7,dronekit,4d4e61b58003e02d207b6c54dcc70ef5af640009,tests/sitl/__main__.py,20,,'errno' imported but unused,A
+pyflakes,8,dronekit,4d4e61b58003e02d207b6c54dcc70ef5af640009,tests/sitl/test_12.py,13,,Missing parentheses in call to 'print'. Did you mean print(...)?,N
+pyflakes,9,dronekit,4d4e61b58003e02d207b6c54dcc70ef5af640009,tests/sitl/test_simple.py,1,,'droneapi.lib.VehicleMode' imported but unused,A
+pyflakes,10,dronekit,4d4e61b58003e02d207b6c54dcc70ef5af640009,tests/sitl/test_simple.py,2,,'pymavlink.mavutil' imported but unused,A
+pyflakes,11,dronekit,4d4e61b58003e02d207b6c54dcc70ef5af640009,tests/sitl/test_simple.py,3,,'time' imported but unused,A
+pyflakes,12,dronekit,4d4e61b58003e02d207b6c54dcc70ef5af640009,tests/sitl/test_simple.py,4,,'sys' imported but unused,A
+pyflakes,13,dronekit,4d4e61b58003e02d207b6c54dcc70ef5af640009,tests/sitl/test_simple.py,5,,'os' imported but unused,A
+pyflakes,14,dronekit,4d4e61b58003e02d207b6c54dcc70ef5af640009,tests/sitl/testlib.py,64,,Missing parentheses in call to 'print'. Did you mean print(...)?,N
+pyflakes,15,dronekit,591f4037438ae02a16f9b3a88d0495c8edb61f45,docs/get_release_notes.py,88,,Missing parentheses in call to 'print'. Did you mean print(...)?,N
+pyflakes,16,dronekit,789c4e7d50f77d2c27f38adfa18c45610bb47c6b,droneapi/module/api.py,69,,"'math' may be undefined, or defined from star imports: droneapi.lib.WebClient",A
+pyflakes,17,dronekit,789c4e7d50f77d2c27f38adfa18c45610bb47c6b,droneapi/module/api.py,69,,"'math' may be undefined, or defined from star imports: droneapi.lib.WebClient",R
+pyflakes,18,dronekit,7e792e186929429ea5bb3810c72b2136135cb156,example/small_demo.py,13,,Missing parentheses in call to 'print'. Did you mean print(...)?,N
+pyflakes,19,dronekit,86c8d031f4b709d0a5a2357dd920da236e1e2e32,example/flight_replay/flight_replay.py,72,,Missing parentheses in call to 'print'. Did you mean print(...)?,N
+pyflakes,20,pandapower,8b04f0c6fc52c2199c296cc9f715fba494b552eb,pandapower/test/result_test_network_generator.py,411,,local variable 's1' is assigned to but never used,A
+pyflakes,21,pandapower,8b04f0c6fc52c2199c296cc9f715fba494b552eb,pandapower/test/result_test_network_generator.py,421,,local variable 's1' is assigned to but never used,A
+pyflakes,22,pandapower,8b04f0c6fc52c2199c296cc9f715fba494b552eb,pandapower/test/result_test_network_generator.py,422,,local variable 's2' is assigned to but never used,A
+pyflakes,23,dronekit,8d41915a7e6643a68e4d700d3bb225196c017ae9,dronekit/__init__.py,11,,'types' imported but unused,A
+pyflakes,24,dronekit,8d41915a7e6643a68e4d700d3bb225196c017ae9,dronekit/__init__.py,123,,redefinition of unused 'listener' from line 112,N
+pyflakes,25,dronekit,8d41915a7e6643a68e4d700d3bb225196c017ae9,dronekit/__init__.py,129,,redefinition of unused 'listener' from line 123,N
+pyflakes,26,dronekit,8d41915a7e6643a68e4d700d3bb225196c017ae9,dronekit/__init__.py,141,,redefinition of unused 'listener' from line 129,N
+pyflakes,27,dronekit,8d41915a7e6643a68e4d700d3bb225196c017ae9,dronekit/__init__.py,155,,redefinition of unused 'listener' from line 141,N
+pyflakes,28,dronekit,8d41915a7e6643a68e4d700d3bb225196c017ae9,dronekit/__init__.py,170,,redefinition of unused 'listener' from line 155,N
+pyflakes,29,dronekit,8d41915a7e6643a68e4d700d3bb225196c017ae9,dronekit/__init__.py,184,,redefinition of unused 'listener' from line 170,N
+pyflakes,30,dronekit,8d41915a7e6643a68e4d700d3bb225196c017ae9,dronekit/__init__.py,191,,redefinition of unused 'listener' from line 184,N
+pyflakes,31,dronekit,8d41915a7e6643a68e4d700d3bb225196c017ae9,dronekit/__init__.py,197,,redefinition of unused 'listener' from line 191,N
+pyflakes,32,dronekit,8d41915a7e6643a68e4d700d3bb225196c017ae9,dronekit/__init__.py,203,,redefinition of unused 'listener' from line 197,N
+pyflakes,33,dronekit,8d41915a7e6643a68e4d700d3bb225196c017ae9,dronekit/__init__.py,223,,redefinition of unused 'listener' from line 203,N
+pyflakes,34,dronekit,8d41915a7e6643a68e4d700d3bb225196c017ae9,dronekit/__init__.py,233,,redefinition of unused 'listener' from line 223,N
+pyflakes,35,dronekit,8d41915a7e6643a68e4d700d3bb225196c017ae9,dronekit/__init__.py,241,,redefinition of unused 'listener' from line 233,N
+pyflakes,36,dronekit,9245266530f7ba0808e784d329e04f54b97b92f4,example/client_sketch.py,28,,Missing parentheses in call to 'print'. Did you mean print(...)?,N
+pyflakes,37,pandapower,a0ec63482777bf4172abf09794e461dded3436c5,pandapower/opf/run_powermodels.py,60,,undefined name 'run_powermodels',A
+pyflakes,38,pandapower,be6ac5ba5c9b1278d49ca8eb54ed55d1c7ae0560,pandapower/shortcircuit/run.py,128,,"'R_EQUIV' may be undefined, or defined from star imports: pandapower.shortcircuit.idx_bus",N
+pyflakes,39,pandapower,be6ac5ba5c9b1278d49ca8eb54ed55d1c7ae0560,pandapower/shortcircuit/run.py,129,,"'X_EQUIV' may be undefined, or defined from star imports: pandapower.shortcircuit.idx_bus",N
+pyflakes,40,dronekit,c268602d1ad3888d5372cd304b40cdf591d65029,droneapi/lib/DroneApi.py,142,,Missing parentheses in call to 'print'. Did you mean print(...)?,N
+pyflakes,41,dronekit,ca3c1466ae721f99fc09ec4ba4ebb2c8d41dbd04,test-upload.py,38,,Missing parentheses in call to 'print'. Did you mean print(...)?,N
+pyflakes,42,pandapower,f7ec9cfbcb193fa3469d14b7deec37396acda401,pandapower/run.py,8,,'functools.partial' imported but unused,A
+pyflakes,43,pandapower,f7ec9cfbcb193fa3469d14b7deec37396acda401,pandapower/run.py,405,,'numpy.hstack' imported but unused,A
+pyflakes,44,pandapower,f7ec9cfbcb193fa3469d14b7deec37396acda401,pandapower/run.py,405,,'numpy.diag' imported but unused,R
+pyflakes,45,pandapower,f7ec9cfbcb193fa3469d14b7deec37396acda401,pandapower/run.py,405,,'numpy.eye' imported but unused,R
+pyflakes,46,pandapower,f7ec9cfbcb193fa3469d14b7deec37396acda401,pandapower/run.py,405,,'numpy.zeros' imported but unused,R
+pylint,0,pandapower,1f8e58f3db0aebeaf9b6f2936b9af75d5bd7c26f,pandapower/test/shortcircuit/test_line_transformer.py,86,C0304,Final newline missing,N
+pylint,1,dronekit,24f616f8942acbe9215b411fd7c482ef818956b7,tests/sitl/__main__.py,169,W4901,Deprecated module 'imp',A
+pylint,2,pandapower,272d24259de28b913294ea32bccdb22976fbdf42,pandapower/pf/create_jacobian_facts.py,387,C0301,Line too long (129/100),N
+pylint,3,pandapower,272d24259de28b913294ea32bccdb22976fbdf42,pandapower/pypower/newtonpf.py,430,C0103,"Variable name ""J_m_hvdc"" doesn't conform to snake_case naming style",N
+pylint,4,pandapower,2b11cdbec6de3d24ff09b4deb580050f61971553,pandapower/plotting/plotly.py,244,R0913,Too many arguments (14/5),N
+pylint,5,pandapower,2b11cdbec6de3d24ff09b4deb580050f61971553,pandapower/plotting/plotly.py,250,R1735,"Consider using '{""type"": 'scatter', ""text"": [], ""mode"": 'markers', ""hoverinfo"": 'text', ... }' instead of a call to 'dict'.",N
+pylint,6,pandapower,2b11cdbec6de3d24ff09b4deb580050f61971553,pandapower/plotting/plotly.py,437,R1735,"Consider using '{""type"": 'scatter', ""text"": [], ""line"": Line(width=width, color=cmap_colors[col_i]), ... }' instead of a call to 'dict'.",N
+pylint,7,pandapower,2b11cdbec6de3d24ff09b4deb580050f61971553,pandapower/plotting/plotly.py,547,C0301,Line too long (122/100),N
+pylint,8,pandapower,2b11cdbec6de3d24ff09b4deb580050f61971553,pandapower/plotting/plotly.py,548,C0301,Line too long (131/100),N
+pylint,9,pandapower,4886d67abe41687df920a5e3b41ac749f40b6479,pandapower/run.py,276,C0301,Line too long (134/100),N
+pylint,10,dronekit,4d4e61b58003e02d207b6c54dcc70ef5af640009,tests/sitl/test_simple.py,4,C0411,"standard import ""sys"" should be placed before third party import ""pymavlink.mavutil"" and first party import ""droneapi.lib.VehicleMode""",N
+pylint,11,pandapower,7de01fc7d25ef7bc7dfd861ada1931adece04ece,pandapower/test/converter/test_from_cim.py,133,C0116,Missing function or method docstring,N
+pylint,12,pandapower,7de01fc7d25ef7bc7dfd861ada1931adece04ece,pandapower/test/converter/test_from_cim.py,165,C0116,Missing function or method docstring,N
+pylint,13,pandapower,7de01fc7d25ef7bc7dfd861ada1931adece04ece,pandapower/test/converter/test_from_cim.py,179,C0116,Missing function or method docstring,N
+pylint,14,pandapower,7de01fc7d25ef7bc7dfd861ada1931adece04ece,pandapower/test/converter/test_from_cim.py,179,C0103,"Function name ""test_SimBench_1_HVMVmixed_1_105_0_sw_modified_res_xward"" doesn't conform to snake_case naming style",N
+pylint,15,pandapower,7de01fc7d25ef7bc7dfd861ada1931adece04ece,pandapower/test/converter/test_from_cim.py,191,C0103,"Argument name ""SimBench_1_HVMVmixed_1_105_0_sw_modified"" doesn't conform to snake_case naming style",N
+pylint,16,pandapower,7de01fc7d25ef7bc7dfd861ada1931adece04ece,pandapower/test/converter/test_from_cim.py,211,W0621,Redefining name 'SimBench_1_HVMVmixed_1_105_0_sw_modified' from outer scope (line 50),N
+pylint,17,pandapower,7de01fc7d25ef7bc7dfd861ada1931adece04ece,pandapower/test/converter/test_from_cim.py,211,C0103,"Argument name ""SimBench_1_HVMVmixed_1_105_0_sw_modified"" doesn't conform to snake_case naming style",N
+pylint,18,pandapower,7de01fc7d25ef7bc7dfd861ada1931adece04ece,pandapower/test/converter/test_from_cim.py,244,C0116,Missing function or method docstring,N
+pylint,19,pandapower,7de01fc7d25ef7bc7dfd861ada1931adece04ece,pandapower/test/converter/test_from_cim.py,245,W0511,TODO: test with different net with better values,N
+pylint,20,pandapower,7de01fc7d25ef7bc7dfd861ada1931adece04ece,pandapower/test/converter/test_from_cim.py,262,C0301,Line too long (108/100),N
+pylint,21,pandapower,7de01fc7d25ef7bc7dfd861ada1931adece04ece,pandapower/test/converter/test_from_cim.py,278,C0301,Line too long (104/100),N
+pylint,22,pandapower,7de01fc7d25ef7bc7dfd861ada1931adece04ece,pandapower/test/converter/test_from_cim.py,315,C0301,Line too long (117/100),N
+pylint,23,pandapower,7de01fc7d25ef7bc7dfd861ada1931adece04ece,pandapower/test/converter/test_from_cim.py,381,W0621,Redefining name 'SimBench_1_HVMVmixed_1_105_0_sw_modified' from outer scope (line 50),N
+pylint,24,pandapower,7de01fc7d25ef7bc7dfd861ada1931adece04ece,pandapower/test/converter/test_from_cim.py,393,C0116,Missing function or method docstring,N
+pylint,25,pandapower,7de01fc7d25ef7bc7dfd861ada1931adece04ece,pandapower/test/converter/test_from_cim.py,405,C0301,Line too long (105/100),N
+pylint,26,pandapower,7de01fc7d25ef7bc7dfd861ada1931adece04ece,pandapower/test/converter/test_from_cim.py,780,C0116,Missing function or method docstring,N
+pylint,27,pandapower,7de01fc7d25ef7bc7dfd861ada1931adece04ece,pandapower/test/converter/test_from_cim.py,827,W0621,Redefining name 'fullgrid' from outer scope (line 11),N
+pylint,28,pandapower,7de01fc7d25ef7bc7dfd861ada1931adece04ece,pandapower/test/converter/test_from_cim.py,882,C0116,Missing function or method docstring,N
+pylint,29,pandapower,7de01fc7d25ef7bc7dfd861ada1931adece04ece,pandapower/test/converter/test_from_cim.py,987,R0915,Too many statements (58/50),N
+pylint,30,pandapower,7de01fc7d25ef7bc7dfd861ada1931adece04ece,pandapower/test/converter/test_from_cim.py,1066,C0116,Missing function or method docstring,N
+pylint,31,pandapower,825623a65e6cf8154d253328313084b214fb8b0c,pandapower/plotting/collections.py,104,R0917,Too many positional arguments (7/5),N
+pylint,32,pandapower,8b04f0c6fc52c2199c296cc9f715fba494b552eb,pandapower/test/result_test_network_generator.py,406,C0116,Missing function or method docstring,N
+pylint,33,dronekit,9245266530f7ba0808e784d329e04f54b97b92f4,dapi_module/DroneApi.py,17,R0205,"Class 'AuthInfo' inherits from object, can be safely removed from bases in python3",N
+pylint,34,dronekit,9245266530f7ba0808e784d329e04f54b97b92f4,dapi_module/DroneApi.py,44,R0205,"Class 'Point3D' inherits from object, can be safely removed from bases in python3",N
+pylint,35,dronekit,9245266530f7ba0808e784d329e04f54b97b92f4,dapi_module/DroneApi.py,62,C0301,Line too long (131/100),N
+pylint,36,dronekit,9245266530f7ba0808e784d329e04f54b97b92f4,dapi_module/DroneApi.py,113,C0301,Line too long (127/100),N
+pylint,37,dronekit,9245266530f7ba0808e784d329e04f54b97b92f4,dapi_module/DroneApi.py,285,R0205,"Class 'Command' inherits from object, can be safely removed from bases in python3",N
+pylint,38,dronekit,9245266530f7ba0808e784d329e04f54b97b92f4,dapi_module/DroneApi.py,297,C0301,Line too long (141/100),N
+pylint,39,dronekit,9e9b3e03c052084f3965025c8096467b67181217,droneapi/lib/__init__.py,49,R0903,Too few public methods (1/2),N
+pylint,40,dronekit,9e9b3e03c052084f3965025c8096467b67181217,droneapi/lib/__init__.py,79,R0903,Too few public methods (1/2),N
+pylint,41,pandapower,a0abb2947e21f5a7c477d4ac981a9c81d3d838ee,pandapower/pypower_extensions/runpf.py,112,C0301,Line too long (111/100),N
+pylint,42,pandapower,a0abb2947e21f5a7c477d4ac981a9c81d3d838ee,pandapower/pypower_extensions/runpf.py,154,C0415,Import outside toplevel (numba._version),N
+pylint,43,pandapower,a0abb2947e21f5a7c477d4ac981a9c81d3d838ee,pandapower/pypower_extensions/runpf.py,164,C0301,Line too long (116/100),N
+pylint,44,pandapower,a0abb2947e21f5a7c477d4ac981a9c81d3d838ee,pandapower/pypower_extensions/runpf.py,187,C0103,"Argument name ""baseMVA"" doesn't conform to snake_case naming style",N
+pylint,45,pandapower,a0abb2947e21f5a7c477d4ac981a9c81d3d838ee,pandapower/pypower_extensions/runpf.py,200,W0612,Unused variable 'on',A
+pylint,46,pandapower,a0abb2947e21f5a7c477d4ac981a9c81d3d838ee,pandapower/pypower_extensions/runpf.py,200,C0103,"Variable name ""baseMVA"" doesn't conform to snake_case naming style",N
+pylint,47,pandapower,a0abb2947e21f5a7c477d4ac981a9c81d3d838ee,pandapower/pypower_extensions/runpf.py,304,R0914,Too many local variables (16/15),N
+pylint,48,pandapower,bb65b4b68aae6ffed5527497751cf6791579f079,tutorials/DER_control_tutorial.py,38,C0301,Line too long (188/100),N
+pylint,49,pandapower,bb65b4b68aae6ffed5527497751cf6791579f079,tutorials/DER_control_tutorial.py,266,W0621,Redefining name 'ow' from outer scope (line 281),N
+ruff,0,pandapower,18ba569c639aaf137d6a08adaa827b187dbdbb3e,pandapower/contingency/contingency.py,196,SIM102,Use a single `if` statement instead of nested `if` statements,N
+ruff,1,dronekit,2431c98dd1a1f648d7de3cddbdde985c94d0a823,droneapi/module/api.py,122,invalid-syntax:,Simple statements must be separated by newlines or semicolons,N
+ruff,2,dronekit,24f616f8942acbe9215b411fd7c482ef818956b7,tests/sitl/__main__.py,172,E722,Do not use bare `except`,A
+ruff,3,pandapower,272d24259de28b913294ea32bccdb22976fbdf42,pandapower/pypower/newtonpf.py,546,F841,Local variable `p_vsc_dc_t` is assigned to but never used,A
+ruff,4,pandapower,2b11cdbec6de3d24ff09b4deb580050f61971553,pandapower/plotting/plotly.py,111,SIM103,"Return the condition `_transform_projection(net, projection) is not None` directly",N
+ruff,5,pandapower,2b11cdbec6de3d24ff09b4deb580050f61971553,pandapower/plotting/plotly.py,189,E722,Do not use bare `except`,A
+ruff,6,pandapower,2b11cdbec6de3d24ff09b4deb580050f61971553,pandapower/plotting/plotly.py,437,C408,Unnecessary `dict()` call (rewrite as a literal),N
+ruff,7,dronekit,4d4e61b58003e02d207b6c54dcc70ef5af640009,tests/sitl/__main__.py,3,UP010,[*] Unnecessary `__future__` import `print_function` for target Python version,N
+ruff,8,dronekit,4d4e61b58003e02d207b6c54dcc70ef5af640009,tests/sitl/__main__.py,20,F401,[*] `errno` imported but unused,A
+ruff,9,dronekit,4d4e61b58003e02d207b6c54dcc70ef5af640009,tests/sitl/test_12.py,15,invalid-syntax:,Simple statements must be separated by newlines or semicolons,N
+ruff,10,dronekit,4d4e61b58003e02d207b6c54dcc70ef5af640009,tests/sitl/test_simple.py,1,F401,[*] `droneapi.lib.VehicleMode` imported but unused,A
+ruff,11,dronekit,4d4e61b58003e02d207b6c54dcc70ef5af640009,tests/sitl/test_simple.py,5,F401,[*] `os` imported but unused,A
+ruff,12,dronekit,5859b833b1ceaa9cbcd4d61bd963c8935460fd0a,examples/vehicle_state/vehicle_state.py,149,invalid-syntax:,Simple statements must be separated by newlines or semicolons,N
+ruff,13,dronekit,591f4037438ae02a16f9b3a88d0495c8edb61f45,docs/get_release_notes.py,105,invalid-syntax:,Simple statements must be separated by newlines or semicolons,N
+ruff,14,dronekit,86c8d031f4b709d0a5a2357dd920da236e1e2e32,example/flight_replay/flight_replay.py,68,UP034,Avoid extraneous parentheses,N
+ruff,15,dronekit,86c8d031f4b709d0a5a2357dd920da236e1e2e32,example/flight_replay/flight_replay.py,72,invalid-syntax:,Simple statements must be separated by newlines or semicolons,N
+ruff,16,pandapower,89492cf7322ae21c7ef63a8dd0b4469432b45ddd,pandapower/toolbox.py,94,G010,[*] Logging statement uses `warn` instead of `warning`,A
+ruff,17,pandapower,89492cf7322ae21c7ef63a8dd0b4469432b45ddd,pandapower/toolbox.py,107,C410,Unnecessary list literal passed to `list()` (remove the outer call to `list()`),N
+ruff,18,pandapower,89492cf7322ae21c7ef63a8dd0b4469432b45ddd,pandapower/toolbox.py,125,G010,[*] Logging statement uses `warn` instead of `warning`,A
+ruff,19,pandapower,89492cf7322ae21c7ef63a8dd0b4469432b45ddd,pandapower/toolbox.py,161,C410,Unnecessary list literal passed to `list()` (remove the outer call to `list()`),N
+ruff,20,dronekit,8d41915a7e6643a68e4d700d3bb225196c017ae9,dronekit/__init__.py,11,F401,`types` imported but unused,A
+ruff,21,dronekit,8d41915a7e6643a68e4d700d3bb225196c017ae9,dronekit/__init__.py,170,F811,Redefinition of unused `listener` from line 155: `listener` redefined here,N
+ruff,22,dronekit,9245266530f7ba0808e784d329e04f54b97b92f4,dapi_module/DroneApi.py,26,UP004,[*] Class `ConnectionInfo` inherits from `object`,N
+ruff,23,dronekit,9245266530f7ba0808e784d329e04f54b97b92f4,dapi_module/DroneApi.py,104,PIE790,[*] Unnecessary `pass` statement,N
+ruff,24,dronekit,9245266530f7ba0808e784d329e04f54b97b92f4,dapi_module/DroneApi.py,219,PIE790,[*] Unnecessary `pass` statement,N
+ruff,25,dronekit,9245266530f7ba0808e784d329e04f54b97b92f4,dapi_module/DroneApi.py,263,UP004,[*] Class `Mission` inherits from `object`,N
+ruff,26,dronekit,9245266530f7ba0808e784d329e04f54b97b92f4,dapi_module/DroneApi.py,293,UP004,[*] Class `CommandSequence` inherits from `object`,N
+ruff,27,dronekit,9245266530f7ba0808e784d329e04f54b97b92f4,example/client_sketch.py,31,invalid-syntax:,Simple statements must be separated by newlines or semicolons,N
+ruff,28,dronekit,9245266530f7ba0808e784d329e04f54b97b92f4,example/client_sketch.py,34,invalid-syntax:,Simple statements must be separated by newlines or semicolons,N
+ruff,29,dronekit,9e9b3e03c052084f3965025c8096467b67181217,droneapi/lib/__init__.py,98,UP004,[*] Class `APIConnection` inherits from `object`,N
+ruff,30,dronekit,9e9b3e03c052084f3965025c8096467b67181217,droneapi/lib/__init__.py,115,UP004,[*] Class `HasAttributeObservers` inherits from `object`,N
+ruff,31,dronekit,9e9b3e03c052084f3965025c8096467b67181217,droneapi/lib/__init__.py,306,PIE790,[*] Unnecessary `pass` statement,N
+ruff,32,dronekit,9e9b3e03c052084f3965025c8096467b67181217,droneapi/lib/__init__.py,357,UP004,[*] Class `CommandSequence` inherits from `object`,N
+ruff,33,dronekit,9e9b3e03c052084f3965025c8096467b67181217,droneapi/lib/__init__.py,386,PIE790,[*] Unnecessary `pass` statement,N
+ruff,34,pandapower,a0abb2947e21f5a7c477d4ac981a9c81d3d838ee,pandapower/pypower_extensions/runpf.py,29,E722,Do not use bare `except`,A
+ruff,35,pandapower,a0abb2947e21f5a7c477d4ac981a9c81d3d838ee,pandapower/pypower_extensions/runpf.py,216,RUF059,Unpacked variable `V0` is never used,A
+ruff,36,pandapower,a0abb2947e21f5a7c477d4ac981a9c81d3d838ee,pandapower/pypower_extensions/runpf.py,216,RUF059,Unpacked variable `gbus` is never used,R
+ruff,37,pandapower,a0abb2947e21f5a7c477d4ac981a9c81d3d838ee,pandapower/pypower_extensions/runpf.py,216,RUF059,Unpacked variable `baseMVA` is never used,R
+ruff,38,pandapower,a0abb2947e21f5a7c477d4ac981a9c81d3d838ee,pandapower/pypower_extensions/runpf.py,285,RUF059,Unpacked variable `pq` is never used,A
+ruff,39,dronekit,b6c0586d77039d5068d541915f89b60c36241936,droneapi/__main__.py,51,UP031,Use format specifiers instead of percent format,N
+ruff,40,dronekit,bed39a5a4addc3f16450ca008fbc6a9fa805122a,examples/vehicle_state/vehicle_state.py,31,invalid-syntax:,Simple statements must be separated by newlines or semicolons,N
+ruff,41,dronekit,bed39a5a4addc3f16450ca008fbc6a9fa805122a,examples/vehicle_state/vehicle_state.py,36,invalid-syntax:,Simple statements must be separated by newlines or semicolons,N
+ruff,42,dronekit,bed39a5a4addc3f16450ca008fbc6a9fa805122a,examples/vehicle_state/vehicle_state.py,92,invalid-syntax:,Simple statements must be separated by newlines or semicolons,N
+ruff,43,dronekit,bed6320aa27601899599547f956dc3ffe3af5d5e,examples/simple_goto/simple_goto.py,59,invalid-syntax:,Simple statements must be separated by newlines or semicolons,N
+ruff,44,dronekit,bed6320aa27601899599547f956dc3ffe3af5d5e,examples/vehicle_state/vehicle_state.py,37,invalid-syntax:,Simple statements must be separated by newlines or semicolons,N
+ruff,45,dronekit,c268602d1ad3888d5372cd304b40cdf591d65029,droneapi/module/api.py,104,invalid-syntax:,Simple statements must be separated by newlines or semicolons,N
+ruff,46,dronekit,c78c1090abc9e2e36b50ee8141244616df0f97b3,examples/channel_overrides/channel_overrides.py,51,invalid-syntax:,Simple statements must be separated by newlines or semicolons,N
+ruff,47,dronekit,ca3c1466ae721f99fc09ec4ba4ebb2c8d41dbd04,test-upload.py,38,invalid-syntax:,Simple statements must be separated by newlines or semicolons,N
+ruff,48,pandapower,f7ec9cfbcb193fa3469d14b7deec37396acda401,pandapower/run.py,405,I001,[*] Import block is un-sorted or un-formatted,N
+ruff,49,pandapower,fd3c3d25956e6f58f665b84aa891d883ad7f364a,pandapower/io_utils.py,131,SIM118,Use `key in dict` instead of `key in dict.keys()`,N

@@ -1,0 +1,6046 @@
+[
+ {
+  "sha": "df279718d69e48cde056ba56df0e03bce0174b37",
+  "files": [
+   "droneapi/lib/DroneApi.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.01,
+    "messages": []
+   },
+   "pylint": {
+    "seconds": 0.38,
+    "messages": []
+   }
+  }
+ },
+ {
+  "sha": "f5e44e8f731ee3002b041f00987ff0b5d8d21f82",
+  "files": [
+   "example/small-demo.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.01,
+    "messages": [
+     {
+      "file": "example/small-demo.py",
+      "line": 15,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "example/small-demo.py",
+      "line": 16,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "example/small-demo.py",
+      "line": 17,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "example/small-demo.py",
+      "line": 18,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "example/small-demo.py",
+      "line": 21,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "example/small-demo.py",
+      "line": 27,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.35,
+    "messages": [
+     {
+      "file": "example/small-demo.py",
+      "line": 15,
+      "code": "E0001",
+      "msg": "Parsing failed: 'Missing parentheses in call to 'print'. Did you mean print(...)? (small-demo, line 15)'",
+      "on_added": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "b16fe4d68dd691bda859c02e59b0c859f90e0266",
+  "files": [
+   "setup.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": []
+   },
+   "pylint": {
+    "seconds": 0.36,
+    "messages": []
+   }
+  }
+ },
+ {
+  "sha": "bb6f073476408bb5161fc8dcc9eec4e2fc957031",
+  "files": [
+   "droneapi/lib/__init__.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.01,
+    "messages": []
+   },
+   "pylint": {
+    "seconds": 0.37,
+    "messages": []
+   }
+  }
+ },
+ {
+  "sha": "36aa54f4edf16f6cb3dec2416b0893118d430b1d",
+  "files": [
+   "droneapi/module/api.py",
+   "example/small_demo.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": [
+     {
+      "file": "droneapi/module/api.py",
+      "line": 46,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "droneapi/module/api.py",
+      "line": 240,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "droneapi/module/api.py",
+      "line": 296,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "droneapi/module/api.py",
+      "line": 352,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "droneapi/module/api.py",
+      "line": 354,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "droneapi/module/api.py",
+      "line": 362,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "droneapi/module/api.py",
+      "line": 363,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "droneapi/module/api.py",
+      "line": 364,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "droneapi/module/api.py",
+      "line": 365,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "droneapi/module/api.py",
+      "line": 366,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "droneapi/module/api.py",
+      "line": 370,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "example/small_demo.py",
+      "line": 16,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "example/small_demo.py",
+      "line": 17,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "example/small_demo.py",
+      "line": 18,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "example/small_demo.py",
+      "line": 19,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "example/small_demo.py",
+      "line": 20,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "example/small_demo.py",
+      "line": 21,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "example/small_demo.py",
+      "line": 22,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "example/small_demo.py",
+      "line": 31,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "example/small_demo.py",
+      "line": 32,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "example/small_demo.py",
+      "line": 57,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "example/small_demo.py",
+      "line": 61,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "example/small_demo.py",
+      "line": 65,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "example/small_demo.py",
+      "line": 68,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "example/small_demo.py",
+      "line": 70,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "example/small_demo.py",
+      "line": 72,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.37,
+    "messages": [
+     {
+      "file": "droneapi/module/api.py",
+      "line": 46,
+      "code": "E0001",
+      "msg": "Parsing failed: 'Missing parentheses in call to 'print'. Did you mean print(...)? (droneapi.module.api, line 46)'",
+      "on_added": false
+     },
+     {
+      "file": "example/small_demo.py",
+      "line": 16,
+      "code": "E0001",
+      "msg": "Parsing failed: 'Missing parentheses in call to 'print'. Did you mean print(...)? (small_demo, line 16)'",
+      "on_added": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "937d74b01a8bd879f4febcd5a5c520c953b9ee86",
+  "files": [
+   "droneapi/lib/webapi_pb2.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": []
+   },
+   "pylint": {
+    "seconds": 0.4,
+    "messages": []
+   }
+  }
+ },
+ {
+  "sha": "dbc369177c96f8f7303a08a26c86338641163d3a",
+  "files": [
+   "droneapi/module/api.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": [
+     {
+      "file": "droneapi/module/api.py",
+      "line": 48,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "droneapi/module/api.py",
+      "line": 246,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "droneapi/module/api.py",
+      "line": 315,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "droneapi/module/api.py",
+      "line": 383,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "droneapi/module/api.py",
+      "line": 385,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.35,
+    "messages": [
+     {
+      "file": "droneapi/module/api.py",
+      "line": 48,
+      "code": "E0001",
+      "msg": "Parsing failed: 'Missing parentheses in call to 'print'. Did you mean print(...)? (droneapi.module.api, line 48)'",
+      "on_added": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "241bacd3ec4d1ac720e0c45c5e562a0c08f3afa4",
+  "files": [
+   "droneapi/module/api.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": [
+     {
+      "file": "droneapi/module/api.py",
+      "line": 244,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "droneapi/module/api.py",
+      "line": 280,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "droneapi/module/api.py",
+      "line": 350,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "droneapi/module/api.py",
+      "line": 415,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "droneapi/module/api.py",
+      "line": 429,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "droneapi/module/api.py",
+      "line": 431,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.35,
+    "messages": [
+     {
+      "file": "droneapi/module/api.py",
+      "line": 244,
+      "code": "E0001",
+      "msg": "Parsing failed: 'Missing parentheses in call to 'print'. Did you mean print(...)? (droneapi.module.api, line 244)'",
+      "on_added": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "8b6189d1d3fd2421c9a653f2911e449c64bbb2e0",
+  "files": [
+   "droneapi/module/api.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": [
+     {
+      "file": "droneapi/module/api.py",
+      "line": 294,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "droneapi/module/api.py",
+      "line": 370,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "droneapi/module/api.py",
+      "line": 441,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "droneapi/module/api.py",
+      "line": 456,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "droneapi/module/api.py",
+      "line": 458,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.35,
+    "messages": [
+     {
+      "file": "droneapi/module/api.py",
+      "line": 294,
+      "code": "E0001",
+      "msg": "Parsing failed: 'Missing parentheses in call to 'print'. Did you mean print(...)? (droneapi.module.api, line 294)'",
+      "on_added": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "6eef088446a710a8266b757b7c4c462badf76795",
+  "files": [
+   "droneapi/module/api.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": [
+     {
+      "file": "droneapi/module/api.py",
+      "line": 139,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "droneapi/module/api.py",
+      "line": 310,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "droneapi/module/api.py",
+      "line": 394,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "droneapi/module/api.py",
+      "line": 465,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "droneapi/module/api.py",
+      "line": 480,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "droneapi/module/api.py",
+      "line": 482,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.34,
+    "messages": [
+     {
+      "file": "droneapi/module/api.py",
+      "line": 139,
+      "code": "E0001",
+      "msg": "Parsing failed: 'Missing parentheses in call to 'print'. Did you mean print(...)? (droneapi.module.api, line 139)'",
+      "on_added": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "b05a9999e44a1e90ddf59ac2dbad7ce88ee74c35",
+  "files": [
+   "tests/cloud_client_test.py",
+   "tests/web_integration_test.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": []
+   },
+   "pylint": {
+    "seconds": 0.63,
+    "messages": []
+   }
+  }
+ },
+ {
+  "sha": "2a3ab95d082c29a7bcd8e2193cbae06953672240",
+  "files": [
+   "setup.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": []
+   },
+   "pylint": {
+    "seconds": 0.33,
+    "messages": []
+   }
+  }
+ },
+ {
+  "sha": "9b9b303e1ddcebb7cb75d3e364faa226dc18742c",
+  "files": [
+   "droneapi/lib/__init__.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": []
+   },
+   "pylint": {
+    "seconds": 0.37,
+    "messages": []
+   }
+  }
+ },
+ {
+  "sha": "d78abc112302d92b8394bbdd3388216abba4173d",
+  "files": [
+   "droneapi/lib/__init__.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.03,
+    "messages": []
+   },
+   "pylint": {
+    "seconds": 0.37,
+    "messages": []
+   }
+  }
+ },
+ {
+  "sha": "7e9dc44155dd8eb57166991b33ebe98271547098",
+  "files": [
+   "droneapi/lib/__init__.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": []
+   },
+   "pylint": {
+    "seconds": 0.36,
+    "messages": []
+   }
+  }
+ },
+ {
+  "sha": "406757653d2ad1e04720ba827f715dbd4fb62952",
+  "files": [
+   "example/vehicle_state/vehicle_state.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": [
+     {
+      "file": "example/vehicle_state/vehicle_state.py",
+      "line": 20,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "example/vehicle_state/vehicle_state.py",
+      "line": 21,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "example/vehicle_state/vehicle_state.py",
+      "line": 22,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "example/vehicle_state/vehicle_state.py",
+      "line": 23,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "example/vehicle_state/vehicle_state.py",
+      "line": 24,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "example/vehicle_state/vehicle_state.py",
+      "line": 25,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "example/vehicle_state/vehicle_state.py",
+      "line": 26,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "example/vehicle_state/vehicle_state.py",
+      "line": 27,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "example/vehicle_state/vehicle_state.py",
+      "line": 28,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "example/vehicle_state/vehicle_state.py",
+      "line": 29,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "example/vehicle_state/vehicle_state.py",
+      "line": 33,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "example/vehicle_state/vehicle_state.py",
+      "line": 37,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "example/vehicle_state/vehicle_state.py",
+      "line": 40,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "example/vehicle_state/vehicle_state.py",
+      "line": 44,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "example/vehicle_state/vehicle_state.py",
+      "line": 50,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "example/vehicle_state/vehicle_state.py",
+      "line": 52,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "example/vehicle_state/vehicle_state.py",
+      "line": 55,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "example/vehicle_state/vehicle_state.py",
+      "line": 59,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "example/vehicle_state/vehicle_state.py",
+      "line": 67,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "example/vehicle_state/vehicle_state.py",
+      "line": 71,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "example/vehicle_state/vehicle_state.py",
+      "line": 75,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "example/vehicle_state/vehicle_state.py",
+      "line": 76,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "example/vehicle_state/vehicle_state.py",
+      "line": 79,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "example/vehicle_state/vehicle_state.py",
+      "line": 85,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "example/vehicle_state/vehicle_state.py",
+      "line": 88,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "example/vehicle_state/vehicle_state.py",
+      "line": 89,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "example/vehicle_state/vehicle_state.py",
+      "line": 92,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "example/vehicle_state/vehicle_state.py",
+      "line": 98,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.35,
+    "messages": [
+     {
+      "file": "example/vehicle_state/vehicle_state.py",
+      "line": 20,
+      "code": "E0001",
+      "msg": "Parsing failed: 'Missing parentheses in call to 'print'. Did you mean print(...)? (vehicle_state, line 20)'",
+      "on_added": true
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "bbf7d95f8115ae9ba862cd4b3defe59bcd7168fc",
+  "files": [
+   "droneapi/lib/__init__.py",
+   "examples/vehicle_state/vehicle_state.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": [
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 20,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 21,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 22,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 23,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 24,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 25,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 26,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 27,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 28,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 29,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 30,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 34,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 38,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 41,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 45,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 51,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 53,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 56,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 60,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 68,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 72,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 76,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 77,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 80,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 86,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 89,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 90,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 93,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 99,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.35,
+    "messages": [
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 20,
+      "code": "E0001",
+      "msg": "Parsing failed: 'Missing parentheses in call to 'print'. Did you mean print(...)? (vehicle_state, line 20)'",
+      "on_added": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "272dc266b4f13cd8abd8a9598662e3aabaa03e5e",
+  "files": [
+   "droneapi/lib/WebClient.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": []
+   },
+   "pylint": {
+    "seconds": 0.38,
+    "messages": [
+     {
+      "file": "droneapi/lib/WebClient.py",
+      "line": 13,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''win32''.",
+      "on_added": true
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "2db66b66bbc4dd5125da256a31e5e41d84d48b9b",
+  "files": [
+   "tests/sitl/__main__.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": []
+   },
+   "pylint": {
+    "seconds": 0.35,
+    "messages": [
+     {
+      "file": "tests/sitl/__main__.py",
+      "line": 29,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''win32''.",
+      "on_added": false
+     },
+     {
+      "file": "tests/sitl/__main__.py",
+      "line": 107,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''win32''.",
+      "on_added": false
+     },
+     {
+      "file": "tests/sitl/__main__.py",
+      "line": 124,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''win32''.",
+      "on_added": false
+     },
+     {
+      "file": "tests/sitl/__main__.py",
+      "line": 133,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''Waiting for connection''.",
+      "on_added": false
+     },
+     {
+      "file": "tests/sitl/__main__.py",
+      "line": 144,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''win32''.",
+      "on_added": false
+     },
+     {
+      "file": "tests/sitl/__main__.py",
+      "line": 162,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''0''.",
+      "on_added": true
+     },
+     {
+      "file": "tests/sitl/__main__.py",
+      "line": 179,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''parameters''.",
+      "on_added": false
+     },
+     {
+      "file": "tests/sitl/__main__.py",
+      "line": 203,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''win32''.",
+      "on_added": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "f5a8e5973601bdaef007725806d810fd2ff46024",
+  "files": [
+   "setup.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": []
+   },
+   "pylint": {
+    "seconds": 0.33,
+    "messages": []
+   }
+  }
+ },
+ {
+  "sha": "c9e9096a62f54b0231a0c00dc3c11e99c8065c30",
+  "files": [
+   "droneapi/lib/__init__.py",
+   "examples/vehicle_state/vehicle_state.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": [
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 19,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 20,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 21,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 22,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 23,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 24,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 25,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 26,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 27,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 28,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 29,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 30,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 31,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 32,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 36,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 40,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 43,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 47,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 53,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 55,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 58,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 62,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 70,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 74,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 78,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 79,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 82,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 87,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 89,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 92,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 95,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 103,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 106,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 107,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 110,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 116,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.39,
+    "messages": [
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 19,
+      "code": "E0001",
+      "msg": "Parsing failed: 'Missing parentheses in call to 'print'. Did you mean print(...)? (vehicle_state, line 19)'",
+      "on_added": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "7d7b9c8f67ed183d352fdb32d974552c91267933",
+  "files": [
+   "tests/sitl/test_110.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.01,
+    "messages": []
+   },
+   "pylint": {
+    "seconds": 0.47,
+    "messages": []
+   }
+  }
+ },
+ {
+  "sha": "f352d4f4a83b72e91357d0ab974c4c994f9f4540",
+  "files": [
+   "dronekit/__init__.py",
+   "tests/sitl/test_localposition.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": [
+     {
+      "file": "dronekit/__init__.py",
+      "line": 426,
+      "code": "PLR2004",
+      "msg": "Magic value used in comparison, consider replacing `50` with a constant variable",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 441,
+      "code": "PLR2004",
+      "msg": "Magic value used in comparison, consider replacing `5` with a constant variable",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 592,
+      "code": "PLR2004",
+      "msg": "Magic value used in comparison, consider replacing `2` with a constant variable",
+      "on_added": true
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.42,
+    "messages": [
+     {
+      "file": "dronekit/__init__.py",
+      "line": 13,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''Windows''.",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 426,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of '50'.",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 441,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of '5'.",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 491,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''PARAM_VALUE''.",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 543,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''HEARTBEAT''.",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 592,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of '2'.",
+      "on_added": true
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "96dac34198c3994c729e544b12c950394e7bf359",
+  "files": [
+   "dronekit/__main__.py",
+   "dronekit/lib/__init__.py",
+   "dronekit/module/api.py",
+   "examples/vehicle_state/vehicle_state.py",
+   "tests/sitl/test_goto.py",
+   "tests/sitl/test_localposition.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": [
+     {
+      "file": "dronekit/__main__.py",
+      "line": 22,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__main__.py",
+      "line": 23,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "dronekit/__main__.py",
+      "line": 24,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "dronekit/__main__.py",
+      "line": 25,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__main__.py",
+      "line": 26,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__main__.py",
+      "line": 27,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__main__.py",
+      "line": 28,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__main__.py",
+      "line": 29,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__main__.py",
+      "line": 30,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__main__.py",
+      "line": 31,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__main__.py",
+      "line": 32,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__main__.py",
+      "line": 33,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__main__.py",
+      "line": 36,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__main__.py",
+      "line": 40,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__main__.py",
+      "line": 43,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__main__.py",
+      "line": 47,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__main__.py",
+      "line": 53,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__main__.py",
+      "line": 55,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__main__.py",
+      "line": 58,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__main__.py",
+      "line": 62,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__main__.py",
+      "line": 78,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__main__.py",
+      "line": 79,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__main__.py",
+      "line": 82,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__main__.py",
+      "line": 101,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 23,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 27,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 28,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 29,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 30,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 31,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 32,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 33,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 34,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 35,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 36,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 37,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 38,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 39,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 40,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 41,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 45,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 49,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 52,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 56,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 62,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 64,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 67,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 71,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 79,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 83,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 87,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 88,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 91,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 96,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 98,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 101,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 104,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 108,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "tests/sitl/test_goto.py",
+      "line": 39,
+      "code": "PLR2004",
+      "msg": "Magic value used in comparison, consider replacing `2` with a constant variable",
+      "on_added": false
+     },
+     {
+      "file": "tests/sitl/test_localposition.py",
+      "line": 15,
+      "code": "PLR2004",
+      "msg": "Magic value used in comparison, consider replacing `2` with a constant variable",
+      "on_added": false
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.45,
+    "messages": [
+     {
+      "file": "dronekit/__main__.py",
+      "line": 22,
+      "code": "E0001",
+      "msg": "Parsing failed: 'Missing parentheses in call to 'print'. Did you mean print(...)? (dronekit.__main__, line 22)'",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 23,
+      "code": "E0001",
+      "msg": "Parsing failed: 'Missing parentheses in call to 'print'. Did you mean print(...)? (vehicle_state, line 23)'",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/module/api.py",
+      "line": 292,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''INITIALISING''.",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/module/api.py",
+      "line": 292,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''MAV''.",
+      "on_added": false
+     },
+     {
+      "file": "tests/sitl/test_goto.py",
+      "line": 36,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''INITIALISING''.",
+      "on_added": false
+     },
+     {
+      "file": "tests/sitl/test_goto.py",
+      "line": 39,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of '2'.",
+      "on_added": false
+     },
+     {
+      "file": "tests/sitl/test_goto.py",
+      "line": 49,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''GUIDED''.",
+      "on_added": false
+     },
+     {
+      "file": "tests/sitl/test_goto.py",
+      "line": 58,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''GUIDED''.",
+      "on_added": false
+     },
+     {
+      "file": "tests/sitl/test_localposition.py",
+      "line": 12,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''INITIALISING''.",
+      "on_added": false
+     },
+     {
+      "file": "tests/sitl/test_localposition.py",
+      "line": 15,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of '2'.",
+      "on_added": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "881f661b4a46d12ca0b76ba06503414415080d82",
+  "files": [
+   "examples/guided_set_speed_yaw/guided_set_speed_yaw.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": [
+     {
+      "file": "examples/guided_set_speed_yaw/guided_set_speed_yaw.py",
+      "line": 25,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/guided_set_speed_yaw/guided_set_speed_yaw.py",
+      "line": 33,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/guided_set_speed_yaw/guided_set_speed_yaw.py",
+      "line": 36,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/guided_set_speed_yaw/guided_set_speed_yaw.py",
+      "line": 39,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/guided_set_speed_yaw/guided_set_speed_yaw.py",
+      "line": 42,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/guided_set_speed_yaw/guided_set_speed_yaw.py",
+      "line": 49,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/guided_set_speed_yaw/guided_set_speed_yaw.py",
+      "line": 52,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/guided_set_speed_yaw/guided_set_speed_yaw.py",
+      "line": 59,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/guided_set_speed_yaw/guided_set_speed_yaw.py",
+      "line": 61,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/guided_set_speed_yaw/guided_set_speed_yaw.py",
+      "line": 287,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/guided_set_speed_yaw/guided_set_speed_yaw.py",
+      "line": 360,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/guided_set_speed_yaw/guided_set_speed_yaw.py",
+      "line": 362,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/guided_set_speed_yaw/guided_set_speed_yaw.py",
+      "line": 618,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/guided_set_speed_yaw/guided_set_speed_yaw.py",
+      "line": 622,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/guided_set_speed_yaw/guided_set_speed_yaw.py",
+      "line": 649,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.34,
+    "messages": [
+     {
+      "file": "examples/guided_set_speed_yaw/guided_set_speed_yaw.py",
+      "line": 25,
+      "code": "E0001",
+      "msg": "Parsing failed: 'Missing parentheses in call to 'print'. Did you mean print(...)? (guided_set_speed_yaw, line 25)'",
+      "on_added": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "35d0604e3274a5487e2fc2f38831306870cf0e7c",
+  "files": [
+   "examples/mission_basic/mission_basic.py",
+   "examples/mission_import_export/mission_import_export.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": [
+     {
+      "file": "examples/mission_basic/mission_basic.py",
+      "line": 23,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/mission_basic/mission_basic.py",
+      "line": 138,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/mission_basic/mission_basic.py",
+      "line": 141,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/mission_basic/mission_basic.py",
+      "line": 144,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/mission_basic/mission_basic.py",
+      "line": 147,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/mission_basic/mission_basic.py",
+      "line": 150,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/mission_basic/mission_basic.py",
+      "line": 157,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/mission_basic/mission_basic.py",
+      "line": 160,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/mission_basic/mission_basic.py",
+      "line": 167,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/mission_basic/mission_basic.py",
+      "line": 169,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/mission_basic/mission_basic.py",
+      "line": 175,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/mission_basic/mission_basic.py",
+      "line": 178,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/mission_basic/mission_basic.py",
+      "line": 186,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/mission_basic/mission_basic.py",
+      "line": 199,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/mission_basic/mission_basic.py",
+      "line": 201,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/mission_basic/mission_basic.py",
+      "line": 204,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/mission_basic/mission_basic.py",
+      "line": 208,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/mission_basic/mission_basic.py",
+      "line": 213,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/mission_import_export/mission_import_export.py",
+      "line": 28,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/mission_import_export/mission_import_export.py",
+      "line": 39,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/mission_import_export/mission_import_export.py",
+      "line": 48,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/mission_import_export/mission_import_export.py",
+      "line": 73,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/mission_import_export/mission_import_export.py",
+      "line": 79,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/mission_import_export/mission_import_export.py",
+      "line": 117,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/mission_import_export/mission_import_export.py",
+      "line": 122,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/mission_import_export/mission_import_export.py",
+      "line": 126,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.35,
+    "messages": [
+     {
+      "file": "examples/mission_basic/mission_basic.py",
+      "line": 23,
+      "code": "E0001",
+      "msg": "Parsing failed: 'Missing parentheses in call to 'print'. Did you mean print(...)? (mission_basic, line 23)'",
+      "on_added": true
+     },
+     {
+      "file": "examples/mission_import_export/mission_import_export.py",
+      "line": 28,
+      "code": "E0001",
+      "msg": "Parsing failed: 'Missing parentheses in call to 'print'. Did you mean print(...)? (mission_import_export, line 28)'",
+      "on_added": true
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "a16546e1990bead7a4a087e05d5d635e9666163c",
+  "files": [
+   "setup.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": []
+   },
+   "pylint": {
+    "seconds": 0.36,
+    "messages": []
+   }
+  }
+ },
+ {
+  "sha": "71de7e8a8ecd90b9a2e029b703fc6b3a84ec7048",
+  "files": [
+   "dronekit/lib/__init__.py",
+   "dronekit/module/api.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": []
+   },
+   "pylint": {
+    "seconds": 0.36,
+    "messages": [
+     {
+      "file": "dronekit/module/api.py",
+      "line": 181,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''INITIALISING''.",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/module/api.py",
+      "line": 181,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''MAV''.",
+      "on_added": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "01b7183d768d349ed06772642eee222bf393634f",
+  "files": [
+   "dronekit/__init__.py",
+   "dronekit/lib/__init__.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": [
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 799,
+      "code": "PLR2004",
+      "msg": "Magic value used in comparison, consider replacing `50` with a constant variable",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 845,
+      "code": "PLR2004",
+      "msg": "Magic value used in comparison, consider replacing `5` with a constant variable",
+      "on_added": false
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.41,
+    "messages": [
+     {
+      "file": "dronekit/__init__.py",
+      "line": 15,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''Windows''.",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 799,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of '50'.",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 845,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of '5'.",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 1160,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''INITIALISING''.",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 1160,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''MAV''.",
+      "on_added": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "e4201bb9aff6626b8d43440fc2689927f21224b5",
+  "files": [
+   "dronekit/lib/__init__.py",
+   "tests/sitl/test_waypoints.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": []
+   },
+   "pylint": {
+    "seconds": 0.37,
+    "messages": [
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 819,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''INITIALISING''.",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 819,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''MAV''.",
+      "on_added": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "f5e71145114b90485b4e8525b167972e79377194",
+  "files": [
+   "examples/vehicle_state/vehicle_state.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": [
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 23,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 27,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 30,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 32,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 36,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 37,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 38,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 39,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 40,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 41,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 42,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 43,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 44,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 45,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 46,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 47,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 48,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 49,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 50,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 51,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 52,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 60,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 64,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 72,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 74,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 86,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 89,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 92,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 98,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 102,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 105,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 114,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 116,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 120,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 123,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 126,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 133,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 143,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 147,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 150,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 153,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 157,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 166,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 168,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 172,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 175,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 183,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 184,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 186,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 190,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 197,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.37,
+    "messages": [
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 23,
+      "code": "E0001",
+      "msg": "Parsing failed: 'Missing parentheses in call to 'print'. Did you mean print(...)? (vehicle_state, line 23)'",
+      "on_added": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "ed56dda2e9214c48fbcda795b4c2b68bd73cc28e",
+  "files": [
+   "dronekit/lib/__init__.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": [
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 1285,
+      "code": "invalid-syntax:",
+      "msg": "Invalid assignment target",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 1285,
+      "code": "invalid-syntax:",
+      "msg": "Expected an expression",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 1287,
+      "code": "invalid-syntax:",
+      "msg": "Expected an expression",
+      "on_added": false
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.36,
+    "messages": [
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 1285,
+      "code": "E0001",
+      "msg": "Parsing failed: 'invalid syntax (dronekit.lib.__init__, line 1285)'",
+      "on_added": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "c2c9240cc1097eba4485fdaaf8af53f7f3f7ff70",
+  "files": [
+   "dronekit/lib/__init__.py",
+   "examples/simple_goto/simple_goto.py",
+   "examples/vehicle_state/vehicle_state.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": [
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 1320,
+      "code": "invalid-syntax:",
+      "msg": "Invalid assignment target",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 1320,
+      "code": "invalid-syntax:",
+      "msg": "Expected an expression",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 1322,
+      "code": "invalid-syntax:",
+      "msg": "Expected an expression",
+      "on_added": false
+     },
+     {
+      "file": "examples/simple_goto/simple_goto.py",
+      "line": 25,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/simple_goto/simple_goto.py",
+      "line": 34,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/simple_goto/simple_goto.py",
+      "line": 37,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/simple_goto/simple_goto.py",
+      "line": 41,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/simple_goto/simple_goto.py",
+      "line": 47,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/simple_goto/simple_goto.py",
+      "line": 50,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/simple_goto/simple_goto.py",
+      "line": 56,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/simple_goto/simple_goto.py",
+      "line": 58,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/simple_goto/simple_goto.py",
+      "line": 65,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/simple_goto/simple_goto.py",
+      "line": 72,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/simple_goto/simple_goto.py",
+      "line": 79,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/simple_goto/simple_goto.py",
+      "line": 83,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 23,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 27,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 30,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 32,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 36,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 37,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 38,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 39,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 40,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 41,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 42,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 43,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 44,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 45,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 46,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 47,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 48,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 49,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 50,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 51,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 52,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 53,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 62,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 64,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 68,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 74,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 80,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 83,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 86,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 92,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 96,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 99,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 108,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 110,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 114,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 117,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 120,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 127,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 137,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 141,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 144,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 147,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 151,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 160,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 162,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 166,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 169,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 177,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 178,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 180,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 184,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 191,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.36,
+    "messages": [
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 1320,
+      "code": "E0001",
+      "msg": "Parsing failed: 'invalid syntax (dronekit.lib.__init__, line 1320)'",
+      "on_added": false
+     },
+     {
+      "file": "examples/simple_goto/simple_goto.py",
+      "line": 25,
+      "code": "E0001",
+      "msg": "Parsing failed: 'Missing parentheses in call to 'print'. Did you mean print(...)? (simple_goto, line 25)'",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 23,
+      "code": "E0001",
+      "msg": "Parsing failed: 'Missing parentheses in call to 'print'. Did you mean print(...)? (vehicle_state, line 23)'",
+      "on_added": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "06446d27c694e2f91a4f4a1ed8fb764680d37408",
+  "files": [
+   "dronekit/lib/__init__.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": [
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 1477,
+      "code": "invalid-syntax:",
+      "msg": "Invalid assignment target",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 1477,
+      "code": "invalid-syntax:",
+      "msg": "Expected an expression",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 1479,
+      "code": "invalid-syntax:",
+      "msg": "Expected an expression",
+      "on_added": false
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.37,
+    "messages": [
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 1477,
+      "code": "E0001",
+      "msg": "Parsing failed: 'invalid syntax (dronekit.lib.__init__, line 1477)'",
+      "on_added": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "a3dad03934bbedcc53f732e29ba6693ea4262659",
+  "files": [
+   "dronekit/lib/__init__.py",
+   "dronekit/test/sitl/test_parameters.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": [
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 1477,
+      "code": "invalid-syntax:",
+      "msg": "Invalid assignment target",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 1477,
+      "code": "invalid-syntax:",
+      "msg": "Expected an expression",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 1479,
+      "code": "invalid-syntax:",
+      "msg": "Expected an expression",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/test/sitl/test_parameters.py",
+      "line": 50,
+      "code": "PLR2004",
+      "msg": "Magic value used in comparison, consider replacing `3.000` with a constant variable",
+      "on_added": true
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.36,
+    "messages": [
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 1477,
+      "code": "E0001",
+      "msg": "Parsing failed: 'invalid syntax (dronekit.lib.__init__, line 1477)'",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/test/sitl/test_parameters.py",
+      "line": 50,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''THR_MIN''.",
+      "on_added": true
+     },
+     {
+      "file": "dronekit/test/sitl/test_parameters.py",
+      "line": 50,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of '3.0'.",
+      "on_added": true
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "89b89bd0a9ae87f17fa7c28a8b5ff714aa2c22fc",
+  "files": [
+   "dronekit/lib/__init__.py",
+   "dronekit/test/sitl/test_localposition.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": [
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 1611,
+      "code": "invalid-syntax:",
+      "msg": "Invalid assignment target",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 1611,
+      "code": "invalid-syntax:",
+      "msg": "Expected an expression",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 1613,
+      "code": "invalid-syntax:",
+      "msg": "Expected an expression",
+      "on_added": false
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.39,
+    "messages": [
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 1611,
+      "code": "E0001",
+      "msg": "Parsing failed: 'invalid syntax (dronekit.lib.__init__, line 1611)'",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/test/sitl/test_localposition.py",
+      "line": 31,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''GUIDED''.",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/test/sitl/test_localposition.py",
+      "line": 40,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''GUIDED''.",
+      "on_added": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "bcfff544d34672190168fd80d61db3cbef640fb7",
+  "files": [
+   "dronekit/lib/__init__.py",
+   "examples/vehicle_state/vehicle_state.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": [
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 1610,
+      "code": "invalid-syntax:",
+      "msg": "Invalid assignment target",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 1610,
+      "code": "invalid-syntax:",
+      "msg": "Expected an expression",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 1612,
+      "code": "invalid-syntax:",
+      "msg": "Expected an expression",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 24,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 29,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 30,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 31,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 32,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 33,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 34,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 35,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 36,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 37,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 38,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 39,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 40,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 41,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 42,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 43,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 44,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 45,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 46,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 47,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 48,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 58,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 60,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 65,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 71,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 77,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 80,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 83,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 89,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 94,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 97,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 99,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 113,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 116,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 119,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 122,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 129,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 135,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 137,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 140,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 143,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 147,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 157,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 159,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 163,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 166,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 173,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 174,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 176,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 178,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 181,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 183,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 186,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 193,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 196,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 206,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 208,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 212,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 218,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 226,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.37,
+    "messages": [
+     {
+      "file": "dronekit/lib/__init__.py",
+      "line": 1610,
+      "code": "E0001",
+      "msg": "Parsing failed: 'invalid syntax (dronekit.lib.__init__, line 1610)'",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 24,
+      "code": "E0001",
+      "msg": "Parsing failed: 'Missing parentheses in call to 'print'. Did you mean print(...)? (vehicle_state, line 24)'",
+      "on_added": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "2ff3bae2f1ed9628b2c7878deeb84c2c0a49e1df",
+  "files": [
+   "dronekit/__init__.py",
+   "examples/drone_delivery/drone_delivery.py",
+   "examples/simple_goto/simple_goto.py",
+   "examples/vehicle_state/vehicle_state.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": [
+     {
+      "file": "dronekit/__init__.py",
+      "line": 1883,
+      "code": "invalid-syntax:",
+      "msg": "Invalid assignment target",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 1883,
+      "code": "invalid-syntax:",
+      "msg": "Expected an expression",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 1885,
+      "code": "invalid-syntax:",
+      "msg": "Expected an expression",
+      "on_added": false
+     },
+     {
+      "file": "examples/drone_delivery/drone_delivery.py",
+      "line": 28,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/drone_delivery/drone_delivery.py",
+      "line": 98,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/drone_delivery/drone_delivery.py",
+      "line": 138,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/drone_delivery/drone_delivery.py",
+      "line": 215,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/simple_goto/simple_goto.py",
+      "line": 22,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/simple_goto/simple_goto.py",
+      "line": 31,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/simple_goto/simple_goto.py",
+      "line": 34,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/simple_goto/simple_goto.py",
+      "line": 38,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/simple_goto/simple_goto.py",
+      "line": 44,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/simple_goto/simple_goto.py",
+      "line": 47,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/simple_goto/simple_goto.py",
+      "line": 53,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/simple_goto/simple_goto.py",
+      "line": 55,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/simple_goto/simple_goto.py",
+      "line": 61,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/simple_goto/simple_goto.py",
+      "line": 64,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/simple_goto/simple_goto.py",
+      "line": 71,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/simple_goto/simple_goto.py",
+      "line": 78,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/simple_goto/simple_goto.py",
+      "line": 82,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 22,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 27,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 28,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 29,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 30,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 31,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 32,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 33,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 34,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 35,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 36,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 37,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 38,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 39,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 40,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 41,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 42,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 43,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 44,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 45,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 46,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 47,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 57,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 59,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 64,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 70,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 76,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 79,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 82,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 88,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 93,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 96,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 98,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 112,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 115,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 118,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 121,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 128,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 134,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 136,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 139,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 142,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 146,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 153,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 155,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 159,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 162,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 169,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 170,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 172,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 174,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 177,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 179,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 182,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 189,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 192,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 202,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 204,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 208,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 214,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 222,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.35,
+    "messages": [
+     {
+      "file": "dronekit/__init__.py",
+      "line": 1883,
+      "code": "E0001",
+      "msg": "Parsing failed: 'invalid syntax (dronekit.__init__, line 1883)'",
+      "on_added": false
+     },
+     {
+      "file": "examples/drone_delivery/drone_delivery.py",
+      "line": 28,
+      "code": "E0001",
+      "msg": "Parsing failed: 'Missing parentheses in call to 'print'. Did you mean print(...)? (drone_delivery, line 28)'",
+      "on_added": false
+     },
+     {
+      "file": "examples/simple_goto/simple_goto.py",
+      "line": 22,
+      "code": "E0001",
+      "msg": "Parsing failed: 'Missing parentheses in call to 'print'. Did you mean print(...)? (simple_goto, line 22)'",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 22,
+      "code": "E0001",
+      "msg": "Parsing failed: 'Missing parentheses in call to 'print'. Did you mean print(...)? (vehicle_state, line 22)'",
+      "on_added": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "61922591d590490fd486e6cb3f3271e9677b4b43",
+  "files": [
+   "examples/follow_me/follow_me.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.01,
+    "messages": [
+     {
+      "file": "examples/follow_me/follow_me.py",
+      "line": 28,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/follow_me/follow_me.py",
+      "line": 38,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/follow_me/follow_me.py",
+      "line": 41,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/follow_me/follow_me.py",
+      "line": 45,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/follow_me/follow_me.py",
+      "line": 51,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/follow_me/follow_me.py",
+      "line": 54,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/follow_me/follow_me.py",
+      "line": 60,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/follow_me/follow_me.py",
+      "line": 62,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/follow_me/follow_me.py",
+      "line": 78,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/follow_me/follow_me.py",
+      "line": 88,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/follow_me/follow_me.py",
+      "line": 98,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/follow_me/follow_me.py",
+      "line": 102,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.35,
+    "messages": [
+     {
+      "file": "examples/follow_me/follow_me.py",
+      "line": 28,
+      "code": "E0001",
+      "msg": "Parsing failed: 'Missing parentheses in call to 'print'. Did you mean print(...)? (follow_me, line 28)'",
+      "on_added": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "0dde190ad535b7ddcb2f801e662c549a89f359af",
+  "files": [
+   "dronekit/__init__.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": [
+     {
+      "file": "dronekit/__init__.py",
+      "line": 1886,
+      "code": "invalid-syntax:",
+      "msg": "Invalid assignment target",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 1886,
+      "code": "invalid-syntax:",
+      "msg": "Expected an expression",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 1888,
+      "code": "invalid-syntax:",
+      "msg": "Expected an expression",
+      "on_added": false
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.36,
+    "messages": [
+     {
+      "file": "dronekit/__init__.py",
+      "line": 1886,
+      "code": "E0001",
+      "msg": "Parsing failed: 'invalid syntax (dronekit.__init__, line 1886)'",
+      "on_added": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "66a0523bceb44e867cab3cddb89b11354198af82",
+  "files": [
+   "dronekit/__init__.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": [
+     {
+      "file": "dronekit/__init__.py",
+      "line": 1900,
+      "code": "invalid-syntax:",
+      "msg": "Invalid assignment target",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 1900,
+      "code": "invalid-syntax:",
+      "msg": "Expected an expression",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 1902,
+      "code": "invalid-syntax:",
+      "msg": "Expected an expression",
+      "on_added": false
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.35,
+    "messages": [
+     {
+      "file": "dronekit/__init__.py",
+      "line": 1900,
+      "code": "E0001",
+      "msg": "Parsing failed: 'invalid syntax (dronekit.__init__, line 1900)'",
+      "on_added": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "dd196378cea92a274fb65ee1d399d65424a852d7",
+  "files": [
+   "dronekit/__init__.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": [
+     {
+      "file": "dronekit/__init__.py",
+      "line": 2099,
+      "code": "invalid-syntax:",
+      "msg": "Invalid assignment target",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 2099,
+      "code": "invalid-syntax:",
+      "msg": "Expected an expression",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 2101,
+      "code": "invalid-syntax:",
+      "msg": "Expected an expression",
+      "on_added": false
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.36,
+    "messages": [
+     {
+      "file": "dronekit/__init__.py",
+      "line": 2099,
+      "code": "E0001",
+      "msg": "Parsing failed: 'invalid syntax (dronekit.__init__, line 2099)'",
+      "on_added": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "b1207a170ecbecb465ae52a63ca7c95da35951c5",
+  "files": [
+   "examples/vehicle_state/vehicle_state.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": [
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 23,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 34,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 39,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 40,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 41,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 42,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 43,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 44,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 45,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 46,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 47,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 48,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 49,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 50,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 51,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 52,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 53,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 54,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 55,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 56,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 57,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 58,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 59,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 60,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": true
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 61,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 62,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 63,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 64,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 65,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 66,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 67,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 68,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 69,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 70,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 71,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 72,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 73,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 74,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 75,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 76,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 77,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 78,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 79,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 80,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 90,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 92,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 97,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 103,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 109,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 112,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 115,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 121,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 126,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 129,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 131,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 145,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 148,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 151,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 154,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 161,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 167,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 169,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 172,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 175,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 179,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 186,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 188,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 192,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 195,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 202,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 203,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 205,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 207,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 210,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 212,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 215,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 222,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 225,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 235,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 237,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 241,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 247,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     },
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 255,
+      "code": "invalid-syntax:",
+      "msg": "Simple statements must be separated by newlines or semicolons",
+      "on_added": false
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.34,
+    "messages": [
+     {
+      "file": "examples/vehicle_state/vehicle_state.py",
+      "line": 23,
+      "code": "E0001",
+      "msg": "Parsing failed: 'Missing parentheses in call to 'print'. Did you mean print(...)? (vehicle_state, line 23)'",
+      "on_added": true
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "fe6226fb087301b058824916568d88ec0d4607e5",
+  "files": [
+   "setup.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": []
+   },
+   "pylint": {
+    "seconds": 0.34,
+    "messages": []
+   }
+  }
+ },
+ {
+  "sha": "270e9d7502e256c4182506591bb9a86541540a4a",
+  "files": [
+   "dronekit/mavlink.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": [
+     {
+      "file": "dronekit/mavlink.py",
+      "line": 45,
+      "code": "PLR2004",
+      "msg": "Magic value used in comparison, consider replacing `2` with a constant variable",
+      "on_added": false
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.38,
+    "messages": [
+     {
+      "file": "dronekit/mavlink.py",
+      "line": 18,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''Windows''.",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/mavlink.py",
+      "line": 45,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of '2'.",
+      "on_added": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "c633a5ca514ac6464a00814f578237e031fef486",
+  "files": [
+   "dronekit/__init__.py",
+   "examples/drone_delivery/drone_delivery.py",
+   "examples/simple_goto/simple_goto.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": [
+     {
+      "file": "dronekit/__init__.py",
+      "line": 2192,
+      "code": "invalid-syntax:",
+      "msg": "Invalid assignment target",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 2192,
+      "code": "invalid-syntax:",
+      "msg": "Expected an expression",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 2194,
+      "code": "invalid-syntax:",
+      "msg": "Expected an expression",
+      "on_added": false
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.41,
+    "messages": [
+     {
+      "file": "dronekit/__init__.py",
+      "line": 2192,
+      "code": "E0001",
+      "msg": "Parsing failed: 'invalid syntax (dronekit.__init__, line 2192)'",
+      "on_added": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "9f6572a9ea20cdeaeba93c4029b5409966d25535",
+  "files": [
+   "examples/reboot/reboot.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": []
+   },
+   "pylint": {
+    "seconds": 0.36,
+    "messages": []
+   }
+  }
+ },
+ {
+  "sha": "c89175ac941d29f7e0f0b5d42f97f96ec268fd6d",
+  "files": [
+   "dronekit/__init__.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": [
+     {
+      "file": "dronekit/__init__.py",
+      "line": 318,
+      "code": "PLR2004",
+      "msg": "Magic value used in comparison, consider replacing `255` with a constant variable",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 327,
+      "code": "PLR2004",
+      "msg": "Magic value used in comparison, consider replacing `255` with a constant variable",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 1131,
+      "code": "PLR2004",
+      "msg": "Magic value used in comparison, consider replacing `5` with a constant variable",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 1315,
+      "code": "PLR2004",
+      "msg": "Magic value used in comparison, consider replacing `50` with a constant variable",
+      "on_added": false
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.54,
+    "messages": [
+     {
+      "file": "dronekit/__init__.py",
+      "line": 318,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of '255'.",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 327,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of '255'.",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 1131,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of '5'.",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 1315,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of '50'.",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 1778,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''INITIALISING''.",
+      "on_added": false
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "e412e95d24169c606edcd87fa1dc309af305eb0e",
+  "files": [
+   "dronekit/__init__.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": [
+     {
+      "file": "dronekit/__init__.py",
+      "line": 318,
+      "code": "PLR2004",
+      "msg": "Magic value used in comparison, consider replacing `255` with a constant variable",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 327,
+      "code": "PLR2004",
+      "msg": "Magic value used in comparison, consider replacing `255` with a constant variable",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 1131,
+      "code": "PLR2004",
+      "msg": "Magic value used in comparison, consider replacing `5` with a constant variable",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 1315,
+      "code": "PLR2004",
+      "msg": "Magic value used in comparison, consider replacing `50` with a constant variable",
+      "on_added": false
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.49,
+    "messages": [
+     {
+      "file": "dronekit/__init__.py",
+      "line": 318,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of '255'.",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 327,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of '255'.",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 1131,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of '5'.",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 1315,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of '50'.",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 1778,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''INITIALISING''.",
+      "on_added": true
+     }
+    ]
+   }
+  }
+ },
+ {
+  "sha": "22ae381f188167d45157b574993bdaaf80778658",
+  "files": [
+   "dronekit/__init__.py"
+  ],
+  "tools": {
+   "ruff": {
+    "seconds": 0.02,
+    "messages": [
+     {
+      "file": "dronekit/__init__.py",
+      "line": 318,
+      "code": "PLR2004",
+      "msg": "Magic value used in comparison, consider replacing `255` with a constant variable",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 327,
+      "code": "PLR2004",
+      "msg": "Magic value used in comparison, consider replacing `255` with a constant variable",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 1132,
+      "code": "PLR2004",
+      "msg": "Magic value used in comparison, consider replacing `5` with a constant variable",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 1316,
+      "code": "PLR2004",
+      "msg": "Magic value used in comparison, consider replacing `50` with a constant variable",
+      "on_added": false
+     }
+    ]
+   },
+   "pylint": {
+    "seconds": 0.54,
+    "messages": [
+     {
+      "file": "dronekit/__init__.py",
+      "line": 318,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of '255'.",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 327,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of '255'.",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 1132,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of '5'.",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 1316,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of '50'.",
+      "on_added": false
+     },
+     {
+      "file": "dronekit/__init__.py",
+      "line": 1779,
+      "code": "R2004",
+      "msg": "Consider using a named constant or an enum instead of ''INITIALISING''.",
+      "on_added": false
+     }
+    ]
+   }
+  }
+ }
+]
